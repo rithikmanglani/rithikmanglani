@@ -5,4 +5,4 @@ I started with video editing. Now I use the same sense of timing to build intera
 **Editing** · Premiere Pro, After Effects, DaVinci Resolve  
 **Development** · React, Next.js, TypeScript, GSAP
 
-<!-- calendar -->
+![GitHub contributions](activity.svg)
